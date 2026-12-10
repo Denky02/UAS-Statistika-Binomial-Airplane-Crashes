@@ -1,4 +1,4 @@
-<img width="1132" height="2268" alt="image" src="https://github.com/user-attachments/assets/cbd2d87e-435d-48c5-b610-961d62435e11" /><img width="1132" height="2268" alt="image" src="https://github.com/user-attachments/assets/65593809-d5c4-485d-a5cd-cab5e31870dc" /># UAS-Statistika-Binomial-Airplane-Crashes
+UAS-Statistika-Binomial-Airplane-Crashes
 Dataset dan hasil tools UAS Statistika Kelompok 4 - Distribusi Binomial pada kasus kecelakaan pesawat 
 
 Anggota Kelompok
